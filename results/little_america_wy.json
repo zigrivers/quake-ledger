@@ -1,0 +1,68 @@
+{
+  "source": "USGS ComCat FDSN event API, M2.5+, type=earthquake (mining explosions and blasts removed)",
+  "snapshot": "data/snapshots/utah_region_m2.5_2000_onward.csv",
+  "tight_box": [
+    [
+      41.53,
+      41.59
+    ],
+    [
+      -109.91,
+      -109.85
+    ]
+  ],
+  "tight_box_counts_by_year": {
+    "2000": 0,
+    "2001": 0,
+    "2002": 0,
+    "2003": 0,
+    "2004": 0,
+    "2005": 0,
+    "2006": 0,
+    "2007": 0,
+    "2008": 0,
+    "2009": 0,
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2013": 0,
+    "2014": 0,
+    "2015": 0,
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 4,
+    "2025": 13,
+    "2026": 23
+  },
+  "tight_box_first_event": "2024-11-19 23:30:53.230000-07:00",
+  "tight_box_total": 40,
+  "largest_2026_in_tight_box": 3.46,
+  "box_size_sensitivity": {
+    "tight (about 7 km x 5 km)": {
+      "before_2024_11_19": 0,
+      "since_2024_11_19": 40,
+      "in_2026": 23
+    },
+    "medium (about 14 km x 11 km)": {
+      "before_2024_11_19": 4,
+      "since_2024_11_19": 40,
+      "in_2026": 23
+    },
+    "wide (about 67 km x 49 km)": {
+      "before_2024_11_19": 27,
+      "since_2024_11_19": 45,
+      "in_2026": 27
+    }
+  },
+  "caveats": [
+    "USGS regional notes say earthquakes tied to trona mining occur in southwestern Wyoming, so a mining link is possible.",
+    "In a wider box there were M2.5+ events before Nov 2024, so 'quiet for 25 years' only holds for the tight box.",
+    "Catalog coverage near the edge of a seismic network can change over time."
+  ]
+}

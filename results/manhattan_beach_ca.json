@@ -1,0 +1,23 @@
+{
+  "source": "USGS ComCat FDSN event API, M2.5+, type=earthquake, box 33.80-33.90N 118.53-118.42W",
+  "snapshot": "data/snapshots/socal_coast_m2.5_2015_onward.csv",
+  "events_2015_through_2026_11_21": 9,
+  "events_since_2026_11_22": 37,
+  "m3_plus_since": 17,
+  "m4_plus_since": 4,
+  "largest_mag_since": 5.01,
+  "largest_event_time": "2026-11-28 09:30:29.730000-08:00",
+  "events_on_2026_11_28": 25,
+  "daily_counts": {
+    "2026-11-22": 1,
+    "2026-11-28": 25,
+    "2026-11-29": 3,
+    "2026-12-03": 2,
+    "2026-12-05": 2,
+    "2026-12-06": 1,
+    "2026-12-07": 2,
+    "2026-12-08": 1
+  },
+  "last_event_in_snapshot": "2026-12-08 06:28:18.680000-08:00",
+  "caveat": "A burst of small earthquakes does not say whether a larger one will follow. This is a pattern, not a forecast."
+}
